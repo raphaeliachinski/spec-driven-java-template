@@ -1,0 +1,23 @@
+name: Bug
+description: Something does not work as specified
+title: "fix: "
+body:
+  - type: markdown
+    attributes:
+      value: "**Remove passwords, tokens, keys and personal data from logs before pasting them.** Write in English."
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, with secrets removed
